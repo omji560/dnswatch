@@ -128,7 +128,7 @@ dnswatch/
 
 ## Author
 
-**OmJi Rai** — B.Tech CSE (Cybersecurity), Bennett University  
+**OmJi** — B.Tech CSE (Cybersecurity), Bennett University  
 CEH Certified | [github.com/omji560](https://github.com/omji560) | [linkedin.com/in/omji-rai](https://linkedin.com/in/omji-rai)
 
 ---
