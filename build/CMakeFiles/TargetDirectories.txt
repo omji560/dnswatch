@@ -1,0 +1,3 @@
+/home/omji/Downloads/dnswatch/build/CMakeFiles/dnswatch.dir
+/home/omji/Downloads/dnswatch/build/CMakeFiles/edit_cache.dir
+/home/omji/Downloads/dnswatch/build/CMakeFiles/rebuild_cache.dir

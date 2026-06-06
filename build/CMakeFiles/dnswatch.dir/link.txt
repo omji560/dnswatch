@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/dnswatch.dir/link.d CMakeFiles/dnswatch.dir/src/main.cpp.o CMakeFiles/dnswatch.dir/src/capture.cpp.o CMakeFiles/dnswatch.dir/src/parser.cpp.o CMakeFiles/dnswatch.dir/src/logger.cpp.o CMakeFiles/dnswatch.dir/src/detector.cpp.o CMakeFiles/dnswatch.dir/src/blocklist.cpp.o CMakeFiles/dnswatch.dir/src/utils.cpp.o -o dnswatch  -lm

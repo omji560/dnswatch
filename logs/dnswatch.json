@@ -1,0 +1,91 @@
+[
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:25:56",
+    "src_ip": "192.168.18.158",
+    "dst_ip": "103.21.187.18",
+    "is_response": false,
+    "questions": [{"qname":"www.linkedin.com","qtype":"A"}],
+    "answers": []
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:25:56",
+    "src_ip": "192.168.18.158",
+    "dst_ip": "103.21.187.18",
+    "is_response": false,
+    "questions": [{"qname":"www.linkedin.com","qtype":"AAAA"}],
+    "answers": []
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:26:01",
+    "src_ip": "192.168.18.158",
+    "dst_ip": "103.21.187.19",
+    "is_response": false,
+    "questions": [{"qname":"www.linkedin.com","qtype":"A"}],
+    "answers": []
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:26:01",
+    "src_ip": "192.168.18.158",
+    "dst_ip": "103.21.187.19",
+    "is_response": false,
+    "questions": [{"qname":"www.linkedin.com","qtype":"AAAA"}],
+    "answers": []
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:26:09",
+    "src_ip": "192.168.18.158",
+    "dst_ip": "103.21.187.18",
+    "is_response": false,
+    "questions": [{"qname":"claude.ai","qtype":"UNKNOWN"}],
+    "answers": []
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:26:09",
+    "src_ip": "192.168.18.158",
+    "dst_ip": "103.21.187.18",
+    "is_response": false,
+    "questions": [{"qname":"claude.ai","qtype":"A"}],
+    "answers": []
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:26:09",
+    "src_ip": "192.168.18.158",
+    "dst_ip": "103.21.187.18",
+    "is_response": false,
+    "questions": [{"qname":"claude.ai","qtype":"AAAA"}],
+    "answers": []
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:26:09",
+    "src_ip": "103.21.187.18",
+    "dst_ip": "192.168.18.158",
+    "is_response": true,
+    "questions": [{"qname":"claude.ai","qtype":"UNKNOWN"}],
+    "answers": [{"type":"UNKNOWN","rdata":"[41 bytes]","ttl":208}]
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:26:09",
+    "src_ip": "103.21.187.18",
+    "dst_ip": "192.168.18.158",
+    "is_response": true,
+    "questions": [{"qname":"claude.ai","qtype":"A"}],
+    "answers": [{"type":"A","rdata":"160.79.104.10","ttl":201}]
+  },
+  {
+    "type": "packet",
+    "timestamp": "2026-06-06T19:26:09",
+    "src_ip": "103.21.187.18",
+    "dst_ip": "192.168.18.158",
+    "is_response": true,
+    "questions": [{"qname":"claude.ai","qtype":"AAAA"}],
+    "answers": [{"type":"AAAA","rdata":"2607:6bc0::10","ttl":169}]
+  }

@@ -1,0 +1,15 @@
+# DNSWatch blocklist — known malicious domains
+# One domain per line. Lines starting with # are comments.
+# Parent-domain matching: evil.com also blocks sub.evil.com
+
+# DNS tunneling tools
+dnscat.com
+iodine.kryo.se
+
+# Known C2 domains
+cobaltstrike.com
+metasploit.com
+
+# Test entries
+malware-test.example.com
+exfil-test.example.com
